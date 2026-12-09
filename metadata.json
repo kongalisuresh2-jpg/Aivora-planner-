@@ -1,0 +1,6 @@
+{
+  "name": "AIVORA",
+  "description": "Multi-agent AI event planning platform where Mastermind, Workhorse, and Devil's Advocate collaborate to transform event ideas into validated execution plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

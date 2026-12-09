@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #121212;
+  --color-obsidian-surface: #181817;
+  --color-obsidian-elevated: #1E1D1B;
+  --color-champagne: #D5B477;
+  --color-champagne-muted: #B8985C;
+  --color-ivory: #F4F0E8;
+  --color-stone: #77736D;
+
+  --font-display: "Clash Display", system-ui, -apple-system, sans-serif;
+  --font-sans: "Satoshi", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #121212;
+    color: #F4F0E8;
+    font-family: "Satoshi", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Clash Display", system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  /* Optical compensation and tabular alignment */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(0.85) sepia(0.25) saturate(1.2) hue-rotate(5deg);
+    cursor: pointer;
+  }
+}
+
+@keyframes dashFlow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.animate-dash-flow {
+  animation: dashFlow 1.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-dash-flow {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
